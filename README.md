@@ -15,13 +15,13 @@ https://warung.page.gd
 
 ## ✨ Fitur Utama
 
-- 🏠 Landing Page Interaktif** dengan navbar yang responsif.  
-- 🎠 Carousel untuk menampilkan foto-foto warung dan produk.  
-- 🛍️ Layanan Warung (Cepat Sampai, Harga Terjangkau, Buka Sampai Malam).  
-- 📊 Grafik Keramaian menggunakan Chart.js.  
-- 📍 Google Maps Embed untuk lokasi warung.  
-- 💬 Testimoni Pelanggan (data diambil dari database MySQL).  
-- 📝 Form Komentar agar pengunjung dapat meninggalkan feedback.  
+- 🏠 **Landing Page Interaktif** dengan navbar yang responsif.  
+- 🎠 **Carousel** untuk menampilkan foto-foto warung dan produk.  
+- 🛍️ **Layanan Warung** (Cepat Sampai, Harga Terjangkau, Buka Sampai Malam).  
+- 📊 **Grafik** Keramaian menggunakan Chart.js.  
+- 📍 **Google Maps Embed** untuk lokasi warung.  
+- 💬 **Testimoni Pelanggan** (data diambil dari database MySQL).  
+- 📝 **Form Komentar** agar pengunjung dapat meninggalkan feedback.  
 
 ---
 
